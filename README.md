@@ -25,14 +25,6 @@
 
 
 
-### 7.6. Material Balance & Logistics for Torus #1 (148 m Gallery, 40 Trees + Understory & Livestock) Calculated for **two parallel planting strips** flanking the 0.9 m service path (2 × 148 m length × 0.8 m width × 0.7 m depth = **165.8 m³ total trench volume**, 3.7 m tree spacing) plus the shaded livestock shelter: | Input Material / Component | Specification & Source | Quantity per Torus #1 | Logistics / Supply Footprint | | :--- | :--- | :--- | :--- | | **Palm & Nurse-Tree Saplings** | 30–50 kg perforated wooden tubs (35–40 L soil ball) | **40 tubs** (~1.6 tons) | 2 standard euro-pallets / 1 pickup load | | **30%-Moisture Fortified Sapropel** | 25% of active root horizon (~23.7 m³ @ 0.85 t/m³), pre-buffered with $CaCO_3$ + $K_2SO_4$ | **20.1 tons** | **1 × 20-ton dump truck** (or 15 IBC kits) from [river-dredger-catamaran](https://github.com) | | **Activated Biochar (Carbon)** | 15% root blend + 6 cm basal capillary lock (~28.4 m³ @ 0.25 t/m³) | **7.1 tons** | Initial batch imported; Torus #2+ produced on-site via sorghum/palm pyrolysis | | **Pioneer *Sorghum bicolor* Seed** | High-density biological drilling & alley nurse crop (30 kg/ha) | **1.5 kg** | Hand-carried pouch; yields ~1.2–1.8 tons dry biomass for mulch/char | | **Understory & Fodder Guild** | Alfalfa, purslane, *Atriplex* saltbush seeds + spineless *Opuntia* pads | **2.0 kg seed + 150 pads** | 1 crate of cuttings + seed pouch; self-propagating perennial groundcover | | **Mineral Salt & Dolomite Kit** | Trace mineral salt licks, crushed dolomite/limestone & oyster shell | **50 kg / year** | 2 sacks; remineralizes distilled AWH water for livestock & poultry | | **Screened Local Dune Sand** | 60% root blend + 20 cm dry collar cap (~104 m³) | **~156 tons** | **0 km transport** (excavated directly from trench & donor perimeter) | | **Organic Mulch (Middle Layer)** | 6 cm shredded palm fronds / sorghum stalks (~14.2 m³) | **~2.5 tons** | Harvested from pioneer sorghum & palm pruning | | **Wind-Ballast Armor (Top Layer)** | 4 cm gravel or SPL-sintered porous ceramic tiles (~9.5 m³) | **~14.2 tons** | Locally screened desert gravel or solar-laser sintered tiles | 
-*******
-
-* **Atmospheric Distillate Remineralization (Zero-Salinity Irrigation + Electrolyte Trough):** Because AWH condensate is pure distilled water (TDS < 15 ppm), drip irrigation causes **zero soil salinization** while dissolving minerals directly from the $CaCO_3$/$K_2SO_4$-buffered sapropel and biochar. For livestock drinking troughs, distilled well water passes through a simple **crushed dolomite/limestone remineralizer cartridge** (raising TDS to ~180 ppm), paired with free-choice **trace mineral salt licks** (NaCl, Mg, Se, Cu, Zn), crushed eggshell/oyster grit for laying hens, and electrolyte-rich *Atriplex* + *Opuntia* forage. 
-
-
-
-
 
 
 
